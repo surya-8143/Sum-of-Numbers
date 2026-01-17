@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Sum-of-Numbers/static/css/main.72cee144.css",
+    "main.js": "/Sum-of-Numbers/static/js/main.4cd29d96.js",
+    "static/js/453.a8152ce0.chunk.js": "/Sum-of-Numbers/static/js/453.a8152ce0.chunk.js",
+    "index.html": "/Sum-of-Numbers/index.html",
+    "main.72cee144.css.map": "/Sum-of-Numbers/static/css/main.72cee144.css.map",
+    "main.4cd29d96.js.map": "/Sum-of-Numbers/static/js/main.4cd29d96.js.map",
+    "453.a8152ce0.chunk.js.map": "/Sum-of-Numbers/static/js/453.a8152ce0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.72cee144.css",
+    "static/js/main.4cd29d96.js"
+  ]
+}
